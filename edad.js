@@ -1,5 +1,4 @@
 //Funcion if else
-
 const edadInput = document.getElementById('edadInput');
 const verificarEdadBtn = document.getElementById('verificarEdad');
 const resultado = document.getElementById('resultado');
